@@ -327,6 +327,8 @@ _Henüz başka projelerde birleştirilmiş pull request yok. İlkleri yolda._
 ### 📡 Son hareketler
 
 <!-- ACTIVITY_START -->
+- **27 Kas** · [yusufbaysoy/yusuf35350](https://github.com/yusufbaysoy/yusuf35350) reposuna push yaptı
+- **28 Kas** · [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) reposuna yıldız verdi
 - **27 Kas** · [yusufbaysoy/yusuf35350](https://github.com/yusufbaysoy/yusuf35350) içinde `main` branch oluşturdu
 - **25 Kas** · [feitangyuan/onetake](https://github.com/feitangyuan/onetake) reposuna yıldız verdi
 - **25 Kas** · [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) reposuna yıldız verdi
@@ -465,7 +467,7 @@ Küçük işletmeler ve diğer geliştiricilerle şu konularda çalışmaktan ke
 </div>
 
 <!-- UPDATED_START -->
-<p align="center"><sub>Otomatik güncellendi: 28 Kasım 2026 15:21 · İstanbul saati</sub></p>
+<p align="center"><sub>Otomatik güncellendi: 29 Kasım 2026 15:34 · İstanbul saati</sub></p>
 <!-- UPDATED_END -->
 
 <p align="center">

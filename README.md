@@ -327,6 +327,8 @@ _No merged pull requests to other projects yet. The first ones are on the way._
 ### 📡 Recent activity
 
 <!-- ACTIVITY_START -->
+- **Nov 27** · Pushed to [yusufbaysoy/yusuf35350](https://github.com/yusufbaysoy/yusuf35350)
+- **Nov 28** · Starred [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)
 - **Nov 27** · Created branch `main` in [yusufbaysoy/yusuf35350](https://github.com/yusufbaysoy/yusuf35350)
 - **Nov 25** · Starred [feitangyuan/onetake](https://github.com/feitangyuan/onetake)
 - **Nov 25** · Starred [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)
@@ -463,7 +465,7 @@ I enjoy working with small businesses and fellow developers on:
 </div>
 
 <!-- UPDATED_START -->
-<p align="center"><sub>Auto-updated November 28, 2026 at 03:21 PM · Europe/Istanbul</sub></p>
+<p align="center"><sub>Auto-updated November 29, 2026 at 03:34 PM · Europe/Istanbul</sub></p>
 <!-- UPDATED_END -->
 
 <p align="center">
