@@ -328,6 +328,7 @@ _Henüz başka projelerde birleştirilmiş pull request yok. İlkleri yolda._
 
 <!-- ACTIVITY_START -->
 - **27 Kas** · [yusufbaysoy/yusuf35350](https://github.com/yusufbaysoy/yusuf35350) reposuna push yaptı
+- **27 Kas** · [yusufbaysoy/claude-toolkit](https://github.com/yusufbaysoy/claude-toolkit) içinde `main` branch oluşturdu
 - **28 Kas** · [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) reposuna yıldız verdi
 - **27 Kas** · [yusufbaysoy/yusuf35350](https://github.com/yusufbaysoy/yusuf35350) içinde `main` branch oluşturdu
 - **25 Kas** · [feitangyuan/onetake](https://github.com/feitangyuan/onetake) reposuna yıldız verdi
@@ -467,7 +468,7 @@ Küçük işletmeler ve diğer geliştiricilerle şu konularda çalışmaktan ke
 </div>
 
 <!-- UPDATED_START -->
-<p align="center"><sub>Otomatik güncellendi: 29 Kasım 2026 15:34 · İstanbul saati</sub></p>
+<p align="center"><sub>Otomatik güncellendi: 30 Kasım 2026 17:26 · İstanbul saati</sub></p>
 <!-- UPDATED_END -->
 
 <p align="center">
