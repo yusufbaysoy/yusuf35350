@@ -314,8 +314,8 @@ My open-source collection of Claude Code **skills** and **MCP servers**, grouped
 ### 🆕 My latest public repositories
 
 <!-- REPOS_START -->
-- **[claude-toolkit](https://github.com/yusufbaysoy/claude-toolkit)** (Python · ★ 0): Curated Claude Code skills and MCP servers for Laravel/PHP, mobile, game, desktop and everyday development
 - **[yusuf35350](https://github.com/yusufbaysoy/yusuf35350)** (JavaScript · ★ 0): Profile README
+- **[claude-toolkit](https://github.com/yusufbaysoy/claude-toolkit)** (Python · ★ 0): Curated Claude Code skills and MCP servers for Laravel/PHP, mobile, game, desktop and everyday development
 <!-- REPOS_END -->
 
 ### 🤝 Contributions to other projects
@@ -466,7 +466,7 @@ I enjoy working with small businesses and fellow developers on:
 </div>
 
 <!-- UPDATED_START -->
-<p align="center"><sub>Auto-updated December 2, 2026 at 12:57 AM · Europe/Istanbul</sub></p>
+<p align="center"><sub>Auto-updated December 3, 2026 at 06:06 AM · Europe/Istanbul</sub></p>
 <!-- UPDATED_END -->
 
 <p align="center">
