@@ -327,18 +327,18 @@ _Henüz başka projelerde birleştirilmiş pull request yok. İlkleri yolda._
 ### 📡 Son hareketler
 
 <!-- ACTIVITY_START -->
+- **7 Ara** · [raysan5/raylib](https://github.com/raysan5/raylib) reposuna yıldız verdi
+- **7 Ara** · [Auburn/FastNoiseLite](https://github.com/Auburn/FastNoiseLite) reposuna yıldız verdi
+- **7 Ara** · [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) reposuna yıldız verdi
+- **7 Ara** · [guillaumeblanc/ozz-animation](https://github.com/guillaumeblanc/ozz-animation) reposuna yıldız verdi
+- **7 Ara** · [RodZill4/material-maker](https://github.com/RodZill4/material-maker) reposuna yıldız verdi
+- **7 Ara** · [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation) reposuna yıldız verdi
+- **7 Ara** · [effekseer/Effekseer](https://github.com/effekseer/Effekseer) reposuna yıldız verdi
+- **7 Ara** · [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D) reposuna yıldız verdi
+- **7 Ara** · [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics) reposuna yıldız verdi
+- **7 Ara** · [Zylann/godot\_voxel](https://github.com/Zylann/godot_voxel) reposuna yıldız verdi
 - **27 Kas** · [yusufbaysoy/yusuf35350](https://github.com/yusufbaysoy/yusuf35350) reposuna push yaptı
 - **27 Kas** · [yusufbaysoy/claude-toolkit](https://github.com/yusufbaysoy/claude-toolkit) içinde `main` branch oluşturdu
-- **28 Kas** · [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) reposuna yıldız verdi
-- **27 Kas** · [yusufbaysoy/yusuf35350](https://github.com/yusufbaysoy/yusuf35350) içinde `main` branch oluşturdu
-- **25 Kas** · [feitangyuan/onetake](https://github.com/feitangyuan/onetake) reposuna yıldız verdi
-- **25 Kas** · [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) reposuna yıldız verdi
-- **25 Kas** · [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) reposuna yıldız verdi
-- **25 Kas** · [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) reposuna yıldız verdi
-- **25 Kas** · [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) reposuna yıldız verdi
-- **25 Kas** · [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) reposuna yıldız verdi
-- **22 Kas** · [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) reposuna yıldız verdi
-- **10 Kas** · [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis) reposuna yıldız verdi
 <!-- ACTIVITY_END -->
 
 ---
@@ -468,7 +468,7 @@ Küçük işletmeler ve diğer geliştiricilerle şu konularda çalışmaktan ke
 </div>
 
 <!-- UPDATED_START -->
-<p align="center"><sub>Otomatik güncellendi: 6 Aralık 2026 15:36 · İstanbul saati</sub></p>
+<p align="center"><sub>Otomatik güncellendi: 7 Aralık 2026 17:12 · İstanbul saati</sub></p>
 <!-- UPDATED_END -->
 
 <p align="center">

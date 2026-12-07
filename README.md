@@ -327,18 +327,18 @@ _No merged pull requests to other projects yet. The first ones are on the way._
 ### 📡 Recent activity
 
 <!-- ACTIVITY_START -->
+- **Dec 7** · Starred [raysan5/raylib](https://github.com/raysan5/raylib)
+- **Dec 7** · Starred [Auburn/FastNoiseLite](https://github.com/Auburn/FastNoiseLite)
+- **Dec 7** · Starred [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer)
+- **Dec 7** · Starred [guillaumeblanc/ozz-animation](https://github.com/guillaumeblanc/ozz-animation)
+- **Dec 7** · Starred [RodZill4/material-maker](https://github.com/RodZill4/material-maker)
+- **Dec 7** · Starred [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation)
+- **Dec 7** · Starred [effekseer/Effekseer](https://github.com/effekseer/Effekseer)
+- **Dec 7** · Starred [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D)
+- **Dec 7** · Starred [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)
+- **Dec 7** · Starred [Zylann/godot\_voxel](https://github.com/Zylann/godot_voxel)
 - **Nov 27** · Pushed to [yusufbaysoy/yusuf35350](https://github.com/yusufbaysoy/yusuf35350)
 - **Nov 27** · Created branch `main` in [yusufbaysoy/claude-toolkit](https://github.com/yusufbaysoy/claude-toolkit)
-- **Nov 28** · Starred [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)
-- **Nov 27** · Created branch `main` in [yusufbaysoy/yusuf35350](https://github.com/yusufbaysoy/yusuf35350)
-- **Nov 25** · Starred [feitangyuan/onetake](https://github.com/feitangyuan/onetake)
-- **Nov 25** · Starred [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)
-- **Nov 25** · Starred [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill)
-- **Nov 25** · Starred [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad)
-- **Nov 25** · Starred [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill)
-- **Nov 25** · Starred [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
-- **Nov 22** · Starred [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill)
-- **Nov 10** · Starred [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis)
 <!-- ACTIVITY_END -->
 
 ---
@@ -466,7 +466,7 @@ I enjoy working with small businesses and fellow developers on:
 </div>
 
 <!-- UPDATED_START -->
-<p align="center"><sub>Auto-updated December 6, 2026 at 03:36 PM · Europe/Istanbul</sub></p>
+<p align="center"><sub>Auto-updated December 7, 2026 at 05:12 PM · Europe/Istanbul</sub></p>
 <!-- UPDATED_END -->
 
 <p align="center">
