@@ -314,8 +314,8 @@ My open-source collection of Claude Code **skills** and **MCP servers**, grouped
 ### 🆕 My latest public repositories
 
 <!-- REPOS_START -->
-- **[yusuf35350](https://github.com/yusufbaysoy/yusuf35350)** (JavaScript · ★ 0): Profile README
 - **[claude-toolkit](https://github.com/yusufbaysoy/claude-toolkit)** (Python · ★ 0): Curated Claude Code skills and MCP servers for Laravel/PHP, mobile, game, desktop and everyday development
+- **[yusuf35350](https://github.com/yusufbaysoy/yusuf35350)** (JavaScript · ★ 0): Profile README
 <!-- REPOS_END -->
 
 ### 🤝 Contributions to other projects
@@ -327,6 +327,7 @@ _No merged pull requests to other projects yet. The first ones are on the way._
 ### 📡 Recent activity
 
 <!-- ACTIVITY_START -->
+- **Dec 8** · Starred [evolution-foundation/evolution-api](https://github.com/evolution-foundation/evolution-api)
 - **Dec 7** · Starred [raysan5/raylib](https://github.com/raysan5/raylib)
 - **Dec 7** · Starred [Auburn/FastNoiseLite](https://github.com/Auburn/FastNoiseLite)
 - **Dec 7** · Starred [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer)
@@ -338,7 +339,6 @@ _No merged pull requests to other projects yet. The first ones are on the way._
 - **Dec 7** · Starred [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)
 - **Dec 7** · Starred [Zylann/godot\_voxel](https://github.com/Zylann/godot_voxel)
 - **Nov 27** · Pushed to [yusufbaysoy/yusuf35350](https://github.com/yusufbaysoy/yusuf35350)
-- **Nov 27** · Created branch `main` in [yusufbaysoy/claude-toolkit](https://github.com/yusufbaysoy/claude-toolkit)
 <!-- ACTIVITY_END -->
 
 ---
@@ -466,7 +466,7 @@ I enjoy working with small businesses and fellow developers on:
 </div>
 
 <!-- UPDATED_START -->
-<p align="center"><sub>Auto-updated December 7, 2026 at 05:12 PM · Europe/Istanbul</sub></p>
+<p align="center"><sub>Auto-updated December 8, 2026 at 05:54 PM · Europe/Istanbul</sub></p>
 <!-- UPDATED_END -->
 
 <p align="center">

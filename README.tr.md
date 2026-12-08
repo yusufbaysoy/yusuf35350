@@ -314,8 +314,8 @@ Yaptığım işlere göre gruplanmış, açık kaynak Claude Code **skill** ve *
 ### 🆕 Son açık repolarım
 
 <!-- REPOS_START -->
-- **[yusuf35350](https://github.com/yusufbaysoy/yusuf35350)** (JavaScript · ★ 0): Profile README
 - **[claude-toolkit](https://github.com/yusufbaysoy/claude-toolkit)** (Python · ★ 0): Curated Claude Code skills and MCP servers for Laravel/PHP, mobile, game, desktop and everyday development
+- **[yusuf35350](https://github.com/yusufbaysoy/yusuf35350)** (JavaScript · ★ 0): Profile README
 <!-- REPOS_END -->
 
 ### 🤝 Başka projelere katkılarım
@@ -327,6 +327,7 @@ _Henüz başka projelerde birleştirilmiş pull request yok. İlkleri yolda._
 ### 📡 Son hareketler
 
 <!-- ACTIVITY_START -->
+- **8 Ara** · [evolution-foundation/evolution-api](https://github.com/evolution-foundation/evolution-api) reposuna yıldız verdi
 - **7 Ara** · [raysan5/raylib](https://github.com/raysan5/raylib) reposuna yıldız verdi
 - **7 Ara** · [Auburn/FastNoiseLite](https://github.com/Auburn/FastNoiseLite) reposuna yıldız verdi
 - **7 Ara** · [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) reposuna yıldız verdi
@@ -338,7 +339,6 @@ _Henüz başka projelerde birleştirilmiş pull request yok. İlkleri yolda._
 - **7 Ara** · [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics) reposuna yıldız verdi
 - **7 Ara** · [Zylann/godot\_voxel](https://github.com/Zylann/godot_voxel) reposuna yıldız verdi
 - **27 Kas** · [yusufbaysoy/yusuf35350](https://github.com/yusufbaysoy/yusuf35350) reposuna push yaptı
-- **27 Kas** · [yusufbaysoy/claude-toolkit](https://github.com/yusufbaysoy/claude-toolkit) içinde `main` branch oluşturdu
 <!-- ACTIVITY_END -->
 
 ---
@@ -468,7 +468,7 @@ Küçük işletmeler ve diğer geliştiricilerle şu konularda çalışmaktan ke
 </div>
 
 <!-- UPDATED_START -->
-<p align="center"><sub>Otomatik güncellendi: 7 Aralık 2026 17:12 · İstanbul saati</sub></p>
+<p align="center"><sub>Otomatik güncellendi: 8 Aralık 2026 17:54 · İstanbul saati</sub></p>
 <!-- UPDATED_END -->
 
 <p align="center">
