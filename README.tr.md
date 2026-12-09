@@ -314,8 +314,8 @@ Yaptığım işlere göre gruplanmış, açık kaynak Claude Code **skill** ve *
 ### 🆕 Son açık repolarım
 
 <!-- REPOS_START -->
-- **[claude-toolkit](https://github.com/yusufbaysoy/claude-toolkit)** (Python · ★ 0): Curated Claude Code skills and MCP servers for Laravel/PHP, mobile, game, desktop and everyday development
 - **[yusuf35350](https://github.com/yusufbaysoy/yusuf35350)** (JavaScript · ★ 0): Profile README
+- **[claude-toolkit](https://github.com/yusufbaysoy/claude-toolkit)** (Python · ★ 0): Curated Claude Code skills and MCP servers for Laravel/PHP, mobile, game, desktop and everyday development
 <!-- REPOS_END -->
 
 ### 🤝 Başka projelere katkılarım
@@ -468,7 +468,7 @@ Küçük işletmeler ve diğer geliştiricilerle şu konularda çalışmaktan ke
 </div>
 
 <!-- UPDATED_START -->
-<p align="center"><sub>Otomatik güncellendi: 8 Aralık 2026 17:54 · İstanbul saati</sub></p>
+<p align="center"><sub>Otomatik güncellendi: 9 Aralık 2026 20:21 · İstanbul saati</sub></p>
 <!-- UPDATED_END -->
 
 <p align="center">
