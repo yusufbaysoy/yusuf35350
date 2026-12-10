@@ -327,6 +327,7 @@ _Henüz başka projelerde birleştirilmiş pull request yok. İlkleri yolda._
 ### 📡 Son hareketler
 
 <!-- ACTIVITY_START -->
+- **10 Ara** · [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) reposuna yıldız verdi
 - **8 Ara** · [evolution-foundation/evolution-api](https://github.com/evolution-foundation/evolution-api) reposuna yıldız verdi
 - **7 Ara** · [raysan5/raylib](https://github.com/raysan5/raylib) reposuna yıldız verdi
 - **7 Ara** · [Auburn/FastNoiseLite](https://github.com/Auburn/FastNoiseLite) reposuna yıldız verdi
@@ -338,7 +339,6 @@ _Henüz başka projelerde birleştirilmiş pull request yok. İlkleri yolda._
 - **7 Ara** · [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D) reposuna yıldız verdi
 - **7 Ara** · [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics) reposuna yıldız verdi
 - **7 Ara** · [Zylann/godot\_voxel](https://github.com/Zylann/godot_voxel) reposuna yıldız verdi
-- **27 Kas** · [yusufbaysoy/yusuf35350](https://github.com/yusufbaysoy/yusuf35350) reposuna push yaptı
 <!-- ACTIVITY_END -->
 
 ---
@@ -468,7 +468,7 @@ Küçük işletmeler ve diğer geliştiricilerle şu konularda çalışmaktan ke
 </div>
 
 <!-- UPDATED_START -->
-<p align="center"><sub>Otomatik güncellendi: 9 Aralık 2026 20:21 · İstanbul saati</sub></p>
+<p align="center"><sub>Otomatik güncellendi: 10 Aralık 2026 21:55 · İstanbul saati</sub></p>
 <!-- UPDATED_END -->
 
 <p align="center">
