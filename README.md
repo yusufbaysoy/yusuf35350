@@ -314,8 +314,8 @@ My open-source collection of Claude Code **skills** and **MCP servers**, grouped
 ### 🆕 My latest public repositories
 
 <!-- REPOS_START -->
-- **[yusuf35350](https://github.com/yusufbaysoy/yusuf35350)** (JavaScript · ★ 0): Profile README
 - **[claude-toolkit](https://github.com/yusufbaysoy/claude-toolkit)** (Python · ★ 0): Curated Claude Code skills and MCP servers for Laravel/PHP, mobile, game, desktop and everyday development
+- **[yusuf35350](https://github.com/yusufbaysoy/yusuf35350)** (JavaScript · ★ 0): Profile README
 <!-- REPOS_END -->
 
 ### 🤝 Contributions to other projects
@@ -327,6 +327,10 @@ _No merged pull requests to other projects yet. The first ones are on the way._
 ### 📡 Recent activity
 
 <!-- ACTIVITY_START -->
+- **Dec 29** · Starred [emilkowalski/skills](https://github.com/emilkowalski/skills)
+- **Dec 29** · Starred [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli)
+- **Dec 29** · Starred [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)
+- **Dec 29** · Starred [zubair-trabzada/geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude)
 - **Dec 10** · Starred [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
 - **Dec 8** · Starred [evolution-foundation/evolution-api](https://github.com/evolution-foundation/evolution-api)
 - **Dec 7** · Starred [raysan5/raylib](https://github.com/raysan5/raylib)
@@ -335,10 +339,6 @@ _No merged pull requests to other projects yet. The first ones are on the way._
 - **Dec 7** · Starred [guillaumeblanc/ozz-animation](https://github.com/guillaumeblanc/ozz-animation)
 - **Dec 7** · Starred [RodZill4/material-maker](https://github.com/RodZill4/material-maker)
 - **Dec 7** · Starred [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation)
-- **Dec 7** · Starred [effekseer/Effekseer](https://github.com/effekseer/Effekseer)
-- **Dec 7** · Starred [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D)
-- **Dec 7** · Starred [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)
-- **Dec 7** · Starred [Zylann/godot\_voxel](https://github.com/Zylann/godot_voxel)
 <!-- ACTIVITY_END -->
 
 ---
@@ -466,7 +466,7 @@ I enjoy working with small businesses and fellow developers on:
 </div>
 
 <!-- UPDATED_START -->
-<p align="center"><sub>Auto-updated December 23, 2026 at 01:54 PM · Europe/Istanbul</sub></p>
+<p align="center"><sub>Auto-updated December 29, 2026 at 02:38 PM · Europe/Istanbul</sub></p>
 <!-- UPDATED_END -->
 
 <p align="center">

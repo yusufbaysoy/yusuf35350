@@ -314,8 +314,8 @@ Yaptığım işlere göre gruplanmış, açık kaynak Claude Code **skill** ve *
 ### 🆕 Son açık repolarım
 
 <!-- REPOS_START -->
-- **[yusuf35350](https://github.com/yusufbaysoy/yusuf35350)** (JavaScript · ★ 0): Profile README
 - **[claude-toolkit](https://github.com/yusufbaysoy/claude-toolkit)** (Python · ★ 0): Curated Claude Code skills and MCP servers for Laravel/PHP, mobile, game, desktop and everyday development
+- **[yusuf35350](https://github.com/yusufbaysoy/yusuf35350)** (JavaScript · ★ 0): Profile README
 <!-- REPOS_END -->
 
 ### 🤝 Başka projelere katkılarım
@@ -327,6 +327,10 @@ _Henüz başka projelerde birleştirilmiş pull request yok. İlkleri yolda._
 ### 📡 Son hareketler
 
 <!-- ACTIVITY_START -->
+- **29 Ara** · [emilkowalski/skills](https://github.com/emilkowalski/skills) reposuna yıldız verdi
+- **29 Ara** · [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) reposuna yıldız verdi
+- **29 Ara** · [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) reposuna yıldız verdi
+- **29 Ara** · [zubair-trabzada/geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude) reposuna yıldız verdi
 - **10 Ara** · [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) reposuna yıldız verdi
 - **8 Ara** · [evolution-foundation/evolution-api](https://github.com/evolution-foundation/evolution-api) reposuna yıldız verdi
 - **7 Ara** · [raysan5/raylib](https://github.com/raysan5/raylib) reposuna yıldız verdi
@@ -335,10 +339,6 @@ _Henüz başka projelerde birleştirilmiş pull request yok. İlkleri yolda._
 - **7 Ara** · [guillaumeblanc/ozz-animation](https://github.com/guillaumeblanc/ozz-animation) reposuna yıldız verdi
 - **7 Ara** · [RodZill4/material-maker](https://github.com/RodZill4/material-maker) reposuna yıldız verdi
 - **7 Ara** · [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation) reposuna yıldız verdi
-- **7 Ara** · [effekseer/Effekseer](https://github.com/effekseer/Effekseer) reposuna yıldız verdi
-- **7 Ara** · [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D) reposuna yıldız verdi
-- **7 Ara** · [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics) reposuna yıldız verdi
-- **7 Ara** · [Zylann/godot\_voxel](https://github.com/Zylann/godot_voxel) reposuna yıldız verdi
 <!-- ACTIVITY_END -->
 
 ---
@@ -468,7 +468,7 @@ Küçük işletmeler ve diğer geliştiricilerle şu konularda çalışmaktan ke
 </div>
 
 <!-- UPDATED_START -->
-<p align="center"><sub>Otomatik güncellendi: 23 Aralık 2026 13:54 · İstanbul saati</sub></p>
+<p align="center"><sub>Otomatik güncellendi: 29 Aralık 2026 14:38 · İstanbul saati</sub></p>
 <!-- UPDATED_END -->
 
 <p align="center">
