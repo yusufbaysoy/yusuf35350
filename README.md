@@ -327,6 +327,7 @@ _No merged pull requests to other projects yet. The first ones are on the way._
 ### 📡 Recent activity
 
 <!-- ACTIVITY_START -->
+- **Jan 1** · Starred [p-e-w/heretic](https://github.com/p-e-w/heretic)
 - **Dec 29** · Starred [emilkowalski/skills](https://github.com/emilkowalski/skills)
 - **Dec 29** · Starred [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli)
 - **Dec 29** · Starred [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)
@@ -338,7 +339,6 @@ _No merged pull requests to other projects yet. The first ones are on the way._
 - **Dec 7** · Starred [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer)
 - **Dec 7** · Starred [guillaumeblanc/ozz-animation](https://github.com/guillaumeblanc/ozz-animation)
 - **Dec 7** · Starred [RodZill4/material-maker](https://github.com/RodZill4/material-maker)
-- **Dec 7** · Starred [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation)
 <!-- ACTIVITY_END -->
 
 ---
@@ -466,7 +466,7 @@ I enjoy working with small businesses and fellow developers on:
 </div>
 
 <!-- UPDATED_START -->
-<p align="center"><sub>Auto-updated December 30, 2026 at 02:15 PM · Europe/Istanbul</sub></p>
+<p align="center"><sub>Auto-updated January 1, 2027 at 02:50 PM · Europe/Istanbul</sub></p>
 <!-- UPDATED_END -->
 
 <p align="center">

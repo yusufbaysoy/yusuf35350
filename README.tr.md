@@ -327,6 +327,7 @@ _Henüz başka projelerde birleştirilmiş pull request yok. İlkleri yolda._
 ### 📡 Son hareketler
 
 <!-- ACTIVITY_START -->
+- **1 Oca** · [p-e-w/heretic](https://github.com/p-e-w/heretic) reposuna yıldız verdi
 - **29 Ara** · [emilkowalski/skills](https://github.com/emilkowalski/skills) reposuna yıldız verdi
 - **29 Ara** · [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) reposuna yıldız verdi
 - **29 Ara** · [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) reposuna yıldız verdi
@@ -338,7 +339,6 @@ _Henüz başka projelerde birleştirilmiş pull request yok. İlkleri yolda._
 - **7 Ara** · [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) reposuna yıldız verdi
 - **7 Ara** · [guillaumeblanc/ozz-animation](https://github.com/guillaumeblanc/ozz-animation) reposuna yıldız verdi
 - **7 Ara** · [RodZill4/material-maker](https://github.com/RodZill4/material-maker) reposuna yıldız verdi
-- **7 Ara** · [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation) reposuna yıldız verdi
 <!-- ACTIVITY_END -->
 
 ---
@@ -468,7 +468,7 @@ Küçük işletmeler ve diğer geliştiricilerle şu konularda çalışmaktan ke
 </div>
 
 <!-- UPDATED_START -->
-<p align="center"><sub>Otomatik güncellendi: 30 Aralık 2026 14:15 · İstanbul saati</sub></p>
+<p align="center"><sub>Otomatik güncellendi: 1 Ocak 2027 14:50 · İstanbul saati</sub></p>
 <!-- UPDATED_END -->
 
 <p align="center">
